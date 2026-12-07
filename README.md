@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nithin Reddy</h1>
+<h1 align="center">Hi 👋, I'm Ummadi Nithin Kumar Reddy</h1>
 
 <h3 align="center">Java Full Stack Developer | 2026 B.Tech CSE Graduate</h3>
 
