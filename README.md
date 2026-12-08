@@ -148,7 +148,7 @@ May 2025 – July 2025
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect With Me.
 
 <p align="center">
   <a href="https://linkedin.com/in/ummadi-nithin-kumar-reddy">
